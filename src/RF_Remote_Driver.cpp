@@ -24,7 +24,7 @@ unsigned long RF_Remote::CheckData(unsigned long value)
 
 void RF_Remote::Actions(unsigned long data)
 {
-    if(data == _buttons[0].Code)
+   /* if(data == _buttons[0].Code)
     {
         _buttons[0].Action;
     }
@@ -39,15 +39,15 @@ void RF_Remote::Actions(unsigned long data)
     else if(data == _buttons[3].Code)
     {
         _buttons[3].Action;
-    }
-}
+    } */
+} 
 
 RF_Remote::RF_Remote()
 {
-    _buttons[0] = {0x1234, off};
+/*    _buttons[0] = {0x1234, off};
     _buttons[1] = {0x1235, off};
     _buttons[2] = {0x1236, off};
-    _buttons[3] = {0x1237, off};
+    _buttons[3] = {0x1237, off}; */
 }
 
 void RF_Remote::init()

@@ -1,6 +1,9 @@
 #ifndef RF_REMOTE_DRIVER_H
 #define RF_REMOTE_DRIVER_H
 
+#pragma once
+#include <stdint.h>
+
 struct RemoteButton
 {
     uint16_t Code;
@@ -10,6 +13,7 @@ struct RemoteButton
 class RF_Remote
 {
     public:
+    RF_Remote();
     void init();
     void loop();
 
